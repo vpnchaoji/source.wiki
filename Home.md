@@ -11,3 +11,6 @@ php中文网站：www.php.cn
 [技术资料](http://shouce.jb51.net/)
 jb51.net资料，汇集了几乎所有的技术开发手册，php、java、python、javascript、JQuery、JQuery Mobile、JQuery ui、bootstrap、apache、nginx、linux、mysql、redix、memcache、RDF技术、git、svn、smarty、thinkphp、tcp/ip、unix、html、html5、css2、css3、xml、sql语法、oracle、正则表达式、redhat系列linux系统命令、java jdk..........
 在线手册、手册下载地址：http://shouce.jb51.net/
+
+**中国人民共和国国家统计局--地区统计**
+http://www.stats.gov.cn/tjsj/tjbz/xzqhdm/201401/t20140116_501070.html
